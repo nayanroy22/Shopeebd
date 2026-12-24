@@ -1,0 +1,6 @@
+{
+  "name": "ShoppeeBD",
+  "description": "All-in-one multi-business digital marketplace powered by AI Calling Agent, bilingual AI Chat, 6-courier real-time fraud checking, unlimited landing page builder, and 6-layer admin protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
